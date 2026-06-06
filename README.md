@@ -2,7 +2,7 @@
 
 A lightweight, pure JavaScript 3D arcade racing game that runs entirely in your web browser. Built on top of **Three.js**, this project features a procedurally generated track circuit, smooth arcade driving physics, and responsive asset rendering—all contained within a single file. No installations, bundlers, or servers required.
 
-[Live Demo Link (If you host it on GitHub Pages)]
+https://gemini-3d-car-racing-game.onrender.com/
 
 ---
 
